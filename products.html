@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop - Kauré</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP MENU -->
+  <div id="menu">
+    <a href="index.html">Home</a>
+    <a href="products.html">Shop</a>
+    <a href="index.html#how">How to Apply</a>
+    <a href="index.html#why">Why Kauré</a>
+    <a href="products.html#order">Order</a>
+    <a href="#order" id="cartBox">&#128722; <span id="cartCount">0</span></a>
+  </div>
+
+  <!-- PAGE BANNER -->
+  <div id="banner">
+    <img src="images/logo.png" alt="Kauré logo" width="220">
+    <h1>The Collection</h1>
+    <p class="tagline">slay and adore</p>
+  </div>
+
+  <!-- SHOP -->
+  <div class="band" id="shop">
+    <p>
+      <button type="button" onclick="showCategory('all')">All</button>
+      <button type="button" onclick="showCategory('nails')">Press-On Nails</button>
+      <button type="button" onclick="showCategory('jewelry')">Jewelry</button>
+    </p>
+
+    <!-- ===== TO ADD A PRODUCT: copy one card block, paste it below,
+         change the class (nails or jewelry), image, badge, name, note and price.
+         For a 1/2 slide: put 2 <img> tags in the slider, hide the 2nd with
+         style="display:none", and add the arrows + counter (see a jhumka card) ===== -->
+
+</div>
+    <div class="card nails">
+      <span class="badge">New</span>
+      <div class="slider">
+        <img src="images/pink-shimmer.jpeg" alt="Pink Shimmer Coffin">
+      </div>
+      <h3>Pink Shimmer Coffin</h3>
+      <p class="note">12 pcs | Coffin shape</p>
+      <p class="price">Rs. 800</p>
+      <button type="button" onclick="orderNow('Pink Shimmer Coffin', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+    </div>
+    <div class="card nails">
+      <span class="badge">Cute</span>
+      <div class="slider">
+        <img src="images/bunny.jpeg" alt="Bunny & Butterfly Set">
+      </div>
+      <h3>Bunny & Butterfly Set</h3>
+      <p class="note">12 pcs | Coffin shape</p>
+      <p class="price">Rs. 1100</p>
+      <button type="button" onclick="orderNow('Bunny & Butterfly Set', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+    </div>
+    <div class="card nails">
+      <span class="badge">Trending</span>
+      <div class="slider">
+        <img src="images/french-floral.jpeg" alt="White French Floral">
+      </div>
+      <h3>White French Floral</h3>
+      <p class="note">12 pcs | Almond shape</p>
+      <p class="price">Rs. 800</p>
+      <button type="button" onclick="orderNow('White French Floral', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+      </div>
+<div class="card nails">
+      <span class="badge">New</span>
+      <div class="slider">
+        <img src="images/blue-chevron.jpeg" alt="Gray Chevron French">
+      </div>
+      <h3>Gray Chevron French</h3>
+      <p class="note">8 pcs | Coffin shape + glue</p>
+      <p class="price">Rs. 500</p>
+      <button type="button" onclick="orderNow('Blue Chevron French', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+    </div>
+    
+    </div>
+    <div class="card nails">
+      <span class="badge">Cute</span>
+      <div class="slider">
+        <img src="images/heart-blush.jpeg" alt="Heart Blush Set">
+      </div>
+      <h3>Heart Blush Set</h3>
+      <p class="note">8 pcs | Coffin shape</p>
+      <p class="price">Rs. 600</p>
+      <button type="button" onclick="orderNow('Heart Blush Set', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+</div>
+    <div class="card nails">
+      <span class="badge">Cute</span>
+      <div class="slider">
+        <img src="images/pink-star.jpeg" alt="Pink Star Set">
+      </div>
+      <h3>Pink Star Set</h3>
+      <p class="note">8 pcs | Short square + glue</p>
+      <p class="price">Rs. 455</p>
+      <button type="button" onclick="orderNow('Pink Star Set', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+</div>
+    <div class="card nails">
+      <span class="badge">Fun</span>
+      <div class="slider">
+        <img src="images/checkered.jpeg" alt="Checkered Green & Blue">
+      </div>
+      <h3>Checkered Green & Blue</h3>
+      <p class="note">8 pcs | Short square</p>
+      <p class="price">Rs. 400</p>
+      <button type="button" onclick="orderNow('Checkered Green & Blue', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+</div>
+    <div class="card nails">
+      <span class="badge">New</span>
+      <div class="slider">
+        <img src="images/lavender.jpeg" alt="Lavender Matte French">
+      </div>
+      <h3>Lavender Matte French</h3>
+      <p class="note">8 pcs | Coffin shape</p>
+      <p class="price">Rs. 500</p>
+      <button type="button" onclick="orderNow('Lavender Matte French', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+
+    </div>
+    <div class="card nails">
+      <span class="badge">Long</span>
+      <div class="slider">
+        <img src="images/green-swirl.jpeg" alt="Green Swirl Coffin">
+      </div>
+      <h3>Green Swirl Coffin</h3>
+      <p class="note">8 pcs | Long coffin</p>
+      <p class="price">Rs. 400</p>
+      <button type="button" onclick="orderNow('Green Swirl Coffin', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+    </div>
+    <div class="card nails">
+      <span class="badge">Limited</span>
+      <div class="slider">
+        <img src="images/yellow-swirl.jpeg" alt="Yellow Swirl Set">
+      </div>
+      <h3>Yellow Swirl Set</h3>
+      <p class="note">8 pcs | Almond shape</p>
+      <p class="price">Rs. 500</p>
+      <button type="button" onclick="orderNow('Yellow Swirl Set', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+    </div>
+    <div class="card nails">
+      <span class="badge">Bold</span>
+      <div class="slider">
+        <img src="images/blue-hearts.jpeg" alt="Midnight Blue Hearts">
+      </div>
+      <h3>Midnight Blue Hearts</h3>
+      <p class="note">12 pcs | Almond shape</p>
+      <p class="price">Rs. 455</p>
+      <button type="button" onclick="orderNow('Midnight Blue Hearts', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+    </div>
+<div class="card nails">
+      <span class="badge">Bold</span>
+      <div class="slider">
+        <img src="images/red-hearts.jpeg" alt="Red Hearts">
+      </div>
+      <h3>Red Hearts</h3>
+      <p class="note">12 pcs | Almond shape</p>
+      <p class="price">Rs. 455</p>
+      <button type="button" onclick="orderNow('Midnight Blue Hearts', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+    </div>
+    <div class="break"></div>
+    <div class="card jewelry">
+      <span class="badge">Desi</span>
+      <div class="slider">
+        <img src="images/silver1.jpeg" alt="Silver Jhumkas">
+        <img src="images/silver2.jpeg" alt="Silver Jhumkas" style="display:none">
+        <button type="button" class="arrow left" onclick="moveSlide(this, -1)">&#10094;</button>
+        <button type="button" class="arrow right" onclick="moveSlide(this, 1)">&#10095;</button>
+        <span class="counter">1/2</span>
+      </div>
+      <h3>Silver Jhumkas</h3>
+      <p class="note">Oxidized silver finish</p>
+      <p class="price">Rs. 450</p>
+      <button type="button" onclick="orderNow('Silver Jhumkas', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+    </div>
+    <div class="card jewelry">
+      <span class="badge">New</span>
+      <div class="slider">
+        <img src="images/blackstone.jpeg" alt="Black Stone Jhumkas">
+      </div>
+      <h3>Black Stone Jhumkas</h3>
+      <p class="note">Silver with black stones</p>
+      <p class="price">Rs. 850</p>
+      <button type="button" onclick="orderNow('Black Stone Jhumkas', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+    </div>
+    <div class="card jewelry">
+      <span class="badge">Gold</span>
+      <div class="slider">
+        <img src="images/goldsq1.jpeg" alt="Gold Square Jhumkas">
+        <img src="images/goldsq2.jpeg" alt="Gold Square Jhumkas" style="display:none">
+        <button type="button" class="arrow left" onclick="moveSlide(this, -1)">&#10094;</button>
+        <button type="button" class="arrow right" onclick="moveSlide(this, 1)">&#10095;</button>
+        <span class="counter">1/2</span>
+      </div>
+      <h3>Gold Square Jhumkas</h3>
+      <p class="note">Antique gold finish</p>
+      <p class="price">Rs. 850</p>
+      <button type="button" onclick="orderNow('Gold Square Jhumkas', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+
+    </div>
+    <div class="card jewelry">
+      <span class="badge">Gold</span>
+      <div class="slider">
+        <img src="images/hoops1.jpeg" alt="Golden Hoops">
+        <img src="images/hoops2.jpeg" alt="Golden Hoops" style="display:none">
+        <button type="button" class="arrow left" onclick="moveSlide(this, -1)">&#10094;</button>
+        <button type="button" class="arrow right" onclick="moveSlide(this, 1)">&#10095;</button>
+        <span class="counter">1/2</span>
+      </div>
+      <h3>Golden Hoops</h3>
+      <p class="note">Wide scalloped edge</p>
+      <p class="price">Rs. 650</p>
+      <button type="button" onclick="orderNow('Golden Hoops', this)">Add to Cart</button>
+      <br>
+      <button type="button" class="revbtn" onclick="toggleReviews(this)">Reviews</button>
+      <div class="reviewbox">
+        <div class="reviewlist">
+          <!-- ADD REVIEWS HERE. Copy this line for each review:
+          <p class="myreview"><strong>Customer name:</strong> Their review.</p> -->
+          <p class="empty">No reviews yet.</p>
+        </div>
+        <input type="text" class="revname" placeholder="Your name">
+        <input type="text" class="revtext" placeholder="Write a review">
+        <button type="button" onclick="addReview(this)">Post</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ORDER FORM -->
+  <div class="section" id="order">
+    <p class="small">~ almost yours ~</p>
+    <h2>Place Your Order</h2>
+    <div id="cartList"><p>Your cart is empty.</p></div>
+    <form onsubmit="return sendOrder()">
+      <p>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" placeholder="Your name">
+      </p>
+      <p>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" placeholder="you@example.com">
+      </p>
+
+      <p>
+        <label for="phone">Phone number:</label><br>
+        <input type="tel" id="phone" placeholder="03xx xxxxxxx">
+      </p>
+      
+      <p>
+        <label for="address">Address:</label><br>
+        <textarea id="address" rows="3" cols="28" placeholder="House no, street, city"></textarea>
+      </p>
+      
+      <p>
+        <label for="note">Message:</label><br>
+        <textarea id="note" rows="3" cols="28"></textarea>
+      </p>
+      <button type="submit">Send Order</button>
+      <button type="reset">Clear</button>
+    </form>
+    <p id="message"></p>
+  </div>
+
+  <!-- FOOTER -->
+  <div id="footer">
+    <h3>Kauré</h3>
+    <p class="tagline">slay and adore</p>
+    <p>&copy; 2026 Kauré. All rights reserved.</p>
+  </div>
+
+  <!-- BIG PHOTO (opens when you click a product photo) -->
+  <div id="photoBox" onclick="closePhoto()">
+    <span id="closeX">&times;</span>
+    <img id="bigPhoto" src="" alt="Big product photo">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
